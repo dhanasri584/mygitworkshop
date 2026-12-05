@@ -1,2 +1,0 @@
-# mygitworkshop
-git workshop guyss
